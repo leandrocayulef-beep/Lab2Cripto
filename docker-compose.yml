@@ -1,0 +1,8 @@
+version: "3.8"
+
+services:
+    dvwa:
+        image: vulnerables/web-dvwa
+        restart: always
+        ports:
+          - "8081:80"
